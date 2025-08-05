@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Interstitial Ad Demo</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <h2>Demo WebView Site</h2>
+    <button id="showAdBtn">Show Ad</button>
+    <script>
+        document.getElementById("showAdBtn").onclick = function() {
+            if (window.AndroidInterface) {
+                window.AndroidInterface.showInterstitialAd();
+            } else {
+                alert("Not running in Android app!");
+            }
+        }
+    </script>
+</body>
+</html>
